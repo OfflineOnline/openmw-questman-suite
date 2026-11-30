@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+    <moduleName>Questman Suite</moduleName>
+    <requiredInstallFiles>
+        <folder source="00 Core" destination="" priority="0"/>
+    </requiredInstallFiles>
+    <installSteps order="Explicit">
+        <installStep name="Components">
+            <optionalFileGroups order="Explicit">
+                <group name="Quest list (Quests and Progress tabs)" type="SelectAny">
+                    <plugins order="Explicit">
+                        <plugin name="Mod Sources">
+                            <description>Quests of mods get their own entry instead of piling up in "Other": a row per mod in the Progress tab, a filter entry, and a guessed category (guild / house questline, Daedric, Vampire, Bounty). Recommended.</description>
+                            <files>
+                                <folder source="01 Mod Sources" destination="" priority="0"/>
+                            </files>
+                            <typeDescriptor>
+                                <type name="Recommended"/>
+                            </typeDescriptor>
+                        </plugin>
+                        <plugin name="Postponed quests">
+                            <description>Pause a quest with Shift+click or the pause button; it sinks to the bottom of the list, Filter > Status lists them.</description>
+                            <files>
+                                <folder source="03 Postponed" destination="" priority="0"/>
+                            </files>
+                            <typeDescriptor>
+                                <type name="Recommended"/>
+                            </typeDescriptor>
+                        </plugin>
+                        <plugin name="Location">
+                            <description>Filter and sort quests by where they send you, and tag quests nobody can place. Knows every settlement of your load order.</description>
+                            <files>
+                                <folder source="04 Location" destination="" priority="0"/>
+                            </files>
+                            <typeDescriptor>
+                                <type name="Recommended"/>
+                            </typeDescriptor>
+                        </plugin>
+                        <plugin name="Landmass filter">
+                            <description>Filter quests by landmass (Morrowind, Solstheim, Skyrim, Cyrodiil ...) or by the landmass you stand on.</description>
+                            <files>
+                                <folder source="06 Landmass Filter" destination="" priority="0"/>
+                            </files>
+                            <typeDescriptor>
+                                <type name="Recommended"/>
+                            </typeDescriptor>
+                        </plugin>
+                        <plugin name="Progress Green">
+                            <description>Finished rows of the Progress tab turn green.</description>
+                            <files>
+                                <folder source="05 Progress Green" destination="" priority="0"/>
+                            </files>
+                            <typeDescriptor>
+                                <type name="Recommended"/>
+                            </typeDescriptor>
+                        </plugin>
+                    </plugins>
+                </group>
+                <group name="New tabs" type="SelectAny">
+                    <plugins order="Explicit">
+                        <plugin name="Notes">
+                            <description>A notes tab: your own notes in groups, pinned notes and quests on the HUD, recent contacts, trainer skills.</description>
+                            <files>
+                                <folder source="02 Notes" destination="" priority="0"/>
+                            </files>
+                            <typeDescriptor>
+                                <type name="Recommended"/>
+                            </typeDescriptor>
+                        </plugin>
+                        <plugin name="NPCs">
+                            <description>Every NPC of your load order: met, heard of, hostile; what they offer and where they live. Names also listed in the Topics tab.</description>
+                            <files>
+                                <folder source="10 NPCs" destination="" priority="0"/>
+                            </files>
+                            <typeDescriptor>
+                                <type name="Recommended"/>
+                            </typeDescriptor>
+                        </plugin>
+                        <plugin name="Places">
+                            <description>Every interior and named place as a tree (Landscape > Region > City > Building), visited or not, spoiler-free names.</description>
+                            <files>
+                                <folder source="11 Places" destination="" priority="0"/>
+                            </files>
+                            <typeDescriptor>
+                                <type name="Recommended"/>
+                            </typeDescriptor>
+                        </plugin>
+                        <plugin name="Treasures">
+                            <description>Unique and legendary items, spoiler-free with hint buttons; found automatically when they are in your pack.</description>
+                            <files>
+                                <folder source="12 Treasures" destination="" priority="0"/>
+                            </files>
+                            <typeDescriptor>
+                                <type name="Recommended"/>
+                            </typeDescriptor>
+                        </plugin>
+                        <plugin name="Library">
+                            <description>Every book and letter, a reading tracker that replaces BookWorm, and reading any book again. Enable QuestmanLibrary.omwscripts after installing.</description>
+                            <files>
+                                <folder source="13 Library" destination="" priority="0"/>
+                            </files>
+                            <typeDescriptor>
+                                <type name="Recommended"/>
+                            </typeDescriptor>
+                        </plugin>
+                    </plugins>
+                </group>
+            </optionalFileGroups>
+        </installStep>
+    </installSteps>
+</config>

@@ -1,0 +1,12 @@
+Questman Library - credits and license
+======================================
+The Library's reading tracker is based on BookWorm for OpenMW by zerac (https://www.nexusmods.com/morrowind/mods/58212),
+which is licensed under the GNU General Public License v3. The Library follows BookWorm's design: which books count
+(BookWorm's list of ignored ids), the messages, the K / L / P keys, the look-at check, the booksRead / notesRead save
+format, and reading a book you do not carry through a temporary copy that is removed again afterwards
+(libraryGlobal.lua is adapted from BookWorm's global.lua). Several message texts are BookWorm's.
+
+Because of that, the Library component (everything in this folder: scripts/questman/library*.lua,
+scripts/questman/ext/library.lua, l10n/QuestmanLibrary, QuestmanLibrary.omwscripts) is distributed under the
+GNU General Public License v3 as well - see "LICENSE (GPLv3).txt". You may copy, change and share it under that
+license. Thanks to zerac for BookWorm.

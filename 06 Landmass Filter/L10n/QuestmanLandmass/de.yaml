@@ -1,0 +1,4 @@
+axis_landmass: "Landmasse"
+axis_here: "Dein Standort"
+here: "Aktuelle Landmasse: {land}"
+unsorted: "Nicht zugeordnet"

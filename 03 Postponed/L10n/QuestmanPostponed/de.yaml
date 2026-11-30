@@ -1,0 +1,4 @@
+filter_axis_status: "Status"
+status_postponed: "Zurückgestellt"
+postpone_quest: "Quest zurückstellen (Shift+Klick)"
+unpostpone_quest: "Quest wieder aufnehmen"

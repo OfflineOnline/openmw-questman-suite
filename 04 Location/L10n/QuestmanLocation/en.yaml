@@ -1,0 +1,6 @@
+sort_location: "By location"
+filter_axis_location: "Location"
+group_no_location: "No known location"
+location_label: "Location (yours)"
+location_label_auto: "Location (guessed)"
+location_tip: "Type a city or region to tag this quest yourself. Clear the field to use the guess again."

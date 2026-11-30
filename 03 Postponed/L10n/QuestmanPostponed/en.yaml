@@ -1,0 +1,4 @@
+filter_axis_status: "Status"
+status_postponed: "Postponed"
+postpone_quest: "Postpone quest (Shift+click)"
+unpostpone_quest: "Resume quest"
