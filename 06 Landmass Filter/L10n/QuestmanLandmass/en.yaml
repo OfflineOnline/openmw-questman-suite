@@ -1,0 +1,4 @@
+axis_landmass: "Landmass"
+axis_here: "Where you are"
+here: "Current landmass: {land}"
+unsorted: "Unsorted"

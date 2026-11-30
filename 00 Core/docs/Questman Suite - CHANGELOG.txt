@@ -1,0 +1,161 @@
+Questman Suite 1.1.0
+====================
+The place tree, rebuilt (Places, NPCs, Treasures, Library "by place", the details of every entry)
+  * New order, everywhere:  Tamriel > Province > District / Hold / Kingdom > Region > Place > Building > Room.
+    Third Era lore as Project Tamriel / Tamriel Rebuilt set it down (PT wiki settlement, region and hold pages).
+  * Morrowind: Vvardenfell District, Mournhold, Telvannis, Narsis, Velothis and Deshaan District, and Old Ebonheart (the
+    Imperial zone, not part of Mournhold District). "Tamriel Rebuilt" is gone as a group: its regions sit in their
+    districts next to Vvardenfell. Settlements decide over regions (Bal Foyen, Hla Bulor, Gorne ... are Mournhold
+    District although their region lies elsewhere). Seas (Sea of Ghosts, Padomaic Ocean) hang under the province.
+  * Mournhold (Tribunal) is in Mournhold District, region Orethan Fields, with Mournhold Temple, the Royal Palace, Old
+    Mournhold, Norenen-dur and Bamz-Amschend inside it - they were in "Unsorted".
+  * Skyrim: the nine holds by their Project Tamriel names (Eastmarch Hold, Haafinheim, The Reach, Winter's Hold ...);
+    no more Eastmarch inside Eastmarch (a region named like its hold is not repeated). Solstheim is part of Skyrim (Third
+    Era) and "Solstheim, " in front of its place names is gone. Uld Vraech is Velothis District, Morrowind.
+  * Cyrodiil: Kingdom of Anvil / Kingdom of Sutch / Kingdom of Kvatch instead of "Gold Coast (County Anvil)" and
+    "Colovia (West Weald)"; Strident Coast is a region of the Kingdom of Anvil. Places of the Sundered Scar / Orethan
+    regions that Project Cyrodiil builds belong to Morrowind.
+  * Hammerfell: Stros M'Kai is the Crownlands, the Chain Isles are Hammerfell, Rihad is the Republic of Rihad, Dragonstar
+    West and Osabi the Kingdom of Dragonstar (the wall through Dragonstar is the border; Dragonstar East is The Reach),
+    Heldorn the Ra-Habi Company Charter (a Crown-aligned statelet on the south bank of the upper Bjoulsae).
+  * High Rock: polities from the PT settlement list and the High Rock 427 team's notes (Jehanna with Kergall, Marivon,
+    Haafinheim's Fort Thian border post, Teorain with Mizor, Cafni Reachmen at Edourac, Bjoulsae River Tribes, Orc Nomads,
+    Imperial forts). Ruins and wizard towers no realm claims (Tulyaron, Gelda, Imidyra, Dyrholm) hang under their region.
+  * The Padomaic Isles are not Tamriel: "Nirn beyond Tamriel > Padomaic Isles > Cathnoquey Territory".
+  * No "Unsorted" heap any more. Every place that used to be there was looked up (readmes, dialogue, scripts, UESP):
+      Oblivion: Deadlands, Magas Volar, Khalaan and Vorthas Uldun (Tamriel Rebuilt: the Raathim "pulled their city into
+        Oblivion"; behind the propylon in Old Ebonheart), Twilight Realm and Infernal Realm (Astrologian's Guild: the
+        pylon portals "release Daedra").
+      Pocket realms: Clockwork City (Sotha Sil), Indoril Mansion, Fyr's Pocket Plane, Physiomiasmic Demesne,
+        Vertikalitat, The Eidolon of Purity, Subfuscous Cupola, Dral's Sanctum, Deep Waters (TR: "the rift to a pocket
+        realm"), The Space Gone Missing (TR Narsis Mages Guild), Tel Meridiem, Twilight Temple, Twilight Wizard's Tower.
+      Dreams and visions: Dagoth Ur's four dreams, A Sudden Memory, The Garden of Dreams, Dark Spring, Dreamscape,
+        Venom, Skooma Cat's Garden.
+      Mundus beyond Nirn: Arkngdamz-Drunulal (orbit of Nirn), the starship Galerion and Ophidira.
+      On the map after all: Grytewake (Bitter Coast), Kora-Dur (Ashlands), Lerian Tomb (Sheogorad), Drakeus (below
+        Ebonheart), the Ossuaries (Ghostfence), Ancestral Refuge, Sennahanib Camp (Orethan Fields), Dusara (Velothis), Khalaan
+        (Old Ebonheart), the Abyss and The Blue Whistle (Craterhold), Massama, A Ship at Sea (Sea of Ghosts), Volenfell
+        and the Sunken Works (Arkngthunch-Sturdumz, West Gash), rooms of Arnchenzel / Arkngthand added by mods,
+        Scarlet Undercroft (Bitter Coast: the amulet comes from the wreck there, the way out leads back there), Vardarai
+        (Morrowind: a cave system "below the ground" on the caravan road from Septim's Gate Pass to Kartur Dale),
+        Massama (the hidden city behind Massama Cave, Grazelands), Tirigan Camp (Armun Ashlands), Meralag (Orethan).
+    Rooms that no door, no script and no dialogue line lead to are kept apart as "Hidden and unused places" (inside
+    their district when it is known) and do not count for NPCs or treasures - with all vanilla files loaded that is a
+    short list: Tribunal's two unused cells "Mournhold" and "Mournhold Temple", Sennahanib Camp (removed by Tamriel
+    Rebuilt for now), six unlinked Tamriel Rebuilt places and a few unlinked rooms of four mods. Empty name-holder cells that
+    scripts need ("Khalaan", "Galisa's Pike", "Sotha Sil,", Ineone's stubs for other mods' places) and editor / holding
+    cells ("000HelnimSkriak1", "favela", "OAAB_Caves", "T_ScriptHolder" ...) are no places at all.
+  * Wilderness of a region that lies in two districts is split between them by the nearest settlement.
+  * Display names: "HR_Heldorn, [Acrobat's House]" -> "Heldorn, Acrobat's House"; "Skyrim, " / "Solstheim, " in front
+    of a name is dropped (the tree shows it). A cell named after its region ("Abecean Sea Region") is wilderness.
+  * Solstheim mods that move the island (Tomb of the Snow Prince) leave the old Bloodmoon "Fort Frostmoth" / "Raven Rock"
+    cells out at sea; they no longer pull those places into Vvardenfell District.
+  * Details show the whole path ("Morrowind > Vvardenfell District > Bitter Coast > Seyda Neen"); the Places search
+    finds districts and regions too ("Mournhold District", "Strident Coast").
+  * New icons for the realms beyond Tamriel; provinces, districts, holds and kingdoms get theirs.
+  * Your own corrections: copy scripts/questman/userGeo.example.lua to userGeo.lua (places, settlements, region
+    districts). The index rebuilds itself when geo.lua or your userGeo.lua changes.
+Other
+  * The world index is rebuilt once automatically (format: the landscape field now reads "Province|District").
+  * Landmass filter understands the new format (Solstheim stays a landmass of its own there; realms keep the last one).
+  * Built-in landscape list: Dwemer Legacy Reforged - Arkngthunch-Sturdumz = Vvardenfell (was "Southern Sea").
+
+Questman Suite 1.0.3
+====================
+Fixed
+  * Notes: the categories showed as "cat_trainer", "cat_pquests" ... (1.0.2).
+  * The world index was not rebuilt after updating the suite, so 1.0.2's fixes did not show (an unrelated quest under
+    West Navy). It now rebuilds by itself whenever the suite's index code changes.
+  * Factions, checked against the UESP quest lists (Tamriel Rebuilt 1012 of 1014, Project Cyrodiil 161 of 162,
+    Skyrim: Home of the Nords 97 of 99 quests now in the same faction / category as there):
+      - a reputation reward (ModPCFacRep 5 "Temple") no longer makes a side quest a faction quest;
+      - a quest belongs to the plugin that writes most of its journal (Dras, Wishmaster, Roaring Arena ... claimed
+        quests of other mods);
+      - the province of a mod quest comes from where its NPCs stand (Astrologians Guild was "Solstheim");
+      - the faction in the quest name wins over a guessed category ("Camonna Tong: The Truth" was Daedric);
+      - one name per faction ("Temple" / "Tribunal Temple", "Great House Hlaalu" / "House Hlaalu"), no more
+        "Camonna Tong (Camonna Tong)";
+      - The Rat Trainer's quests were counted as Tribunal Main Quest.
+  * Categories: the quest name decides first, then the mod, then the journal text (Wishmaster quests are Daedric, not
+    Delivery or Vampire); "Imperial Bounty: ..." quests are Bounty quests; companion mods (Dras, Ineone ...) are found
+    from their companion scripts.
+  * Developer test cells (ToddTest, T_Test_PC, DAT_Test, GVEA_TestingCell ...) no longer count as places: NPCs,
+    treasures, places and books that exist only there are left out or shown as "Script / quest" (Azura's Star pointed
+    to ToddTest; 536 NPCs sat in "Test and technical cells"). Places the player is sent to by a script (Fyr's Pocket
+    Plane) stay.
+  * More proper mod names (Gah Sadrith Redux, Port Telvannis Redux, Nerevar Stronghold Story Mode, Cyrodiil Travel,
+    The Old Lie, A Face Left Behind, Rihad, Katars & Knuckles, Stros M'Kai ...); patches count for their mod.
+  * Landmass filter: Stros M'Kai / Chain Isles = Hammerfell, Southern Sea = Morrowind, Markarth = Skyrim.
+  * Index build: no more 10-30 ms hitches in the faction / category steps.
+  * Region and role icons are 32 px (no "Scaling image" warnings in openmw.log).
+New
+  * NPCs: quest NPCs who wait in a holding cell until a script brings them in are shown where the script moves them,
+    with a note in their details.
+  * Treasures: two different items with one name (Trueflame unlit / lit, a mod's replica) get a short tag.
+
+Questman Suite 1.0.2
+====================
+New
+  * Faction analysis in the world index: it reads the real faction records of your load order and finds each quest's
+    faction from its name, the faction commands of the scripts that set its journal and the faction filters of its
+    dialogue lines.
+      - Province guilds get their own row: "Cyrodiil Fighters Guild", "Skyrim Mages Guild", "Hammerfell Mages Guild"...
+        instead of all landing in the vanilla "Fighters Guild" / "Mages Guild" bucket. The "highest rank" check uses the
+        real province faction too.
+      - Mod factions are found as their own faction: Ratcatchers Guild, Astrologians Guild, Kingdom of Anvil side jobs,
+        Skyrim clans (Bear Clan, Khulari Clan ...) and whatever your load order has.
+      - A dialogue line only for members of a faction counts when at least half of the quest's lines carry it (an
+        extra "if you are in the Navy" branch no longer makes a jail-break quest a Navy quest).
+      - The vanilla guilds read "Morrowind Fighters Guild", "Morrowind Mages Guild" ... when your load order has
+        their province versions.
+    Questman's own rules still win where they name a different faction. The index is rebuilt once automatically.
+  * More categories in the Progress tab, filter and quest details: Werewolf Quests, Escort Quests, Delivery Quests,
+    Treasure Hunts, Companion Quests, Pilgrimages - from the quest name, the journal text and the scripts of the quest
+    (AIEscort, BecomeWerewolf ...). Quests left as "Miscellaneous" also get Bounty / Daedric / Vampire / Main Quest
+    this way, vanilla ones included.
+  * Categories with quests from two or more provinces (3+ quests each) are split: "Morrowind Bounty Quests",
+    "Cyrodiil Bounty Quests", "Skyrim Bounty Quests", "Cyrodiil Guild Faction Quests" ...
+  * Progress tab: the "By factions" column also uses free width ("Order of Itinerant Priests" was cut off).
+
+Questman Suite 1.0.1
+====================
+  * Proper mod names in the Progress tab (NEMAS list + better automatic names), PI_Main = Padomaic Isles.
+  * Ratcatcher's Guild is its own mod instead of Project Cyrodiil "misc".
+  * BookWorm Bridge as a separate optional download.
+
+Questman Suite 1.0.0
+====================
+First release as one suite (before: twelve separate add-on zips plus two offline tools).
+
+New
+  * World index built inside the game. Replaces QuestWorld.exe / QuestSources.exe / build_quest_sources.py and their .bat
+    files: no paths, no Python, no re-running after a mod list change. Reads the plugins through openmw.vfs in small
+    time slices (also while paused in menus), caches the result per load order, rebuilds itself when the load order or
+    userConfig.lua changes. Checked against the old tools: identical lists on test load orders.
+  * One installer (FOMOD) with every add-on as an option.
+  * NPCs / Places / Treasures tabs show the index state, with "Rebuild index" and "Index report to log".
+  * Location knows every settlement of your load order, not only a built-in list (and matches faster).
+  * "BookWorm - Questman Bridge" as a separate optional download (needs BookWorm; one-time take-over of reading progress).
+  * Mod names: proper names for 1370 NEMAS plugins, and readable names for any other plugin (OpenMW gives Lua the file
+    names in lower case: "smuggler's market" is now "Smuggler's Market", author tags like "DM_" are dropped).
+  * Progress tab: the "By add-ons" column uses the free width, so long mod names are no longer cut off.
+  * Mod Sources: when the index knows the plugin that defines a quest, that mod wins over the id-prefix rules
+    (Ratcatcher's Guild uses Project Cyrodiil's "PC_" ids but is its own mod).
+  * The Library is now clearly marked as based on BookWorm and licensed GPLv3 like BookWorm (license file, credits,
+    a header in every Library script).
+  * userConfig.lua for your own landscapes / regions / mod names / item rules / quest categories (survives updates).
+
+Changed
+  * Core finds add-ons by their files (scripts/questman/ext/*.lua) instead of a fixed list of names.
+    The Landmass filter is called landmass.lua now (it had to pretend to be "checklist.lua" before).
+  * Shared parts live in Core once: treeBrowse.lua, regionInfo.lua, the region icons, the NPC / place lists
+    (were copied into three add-ons each). The unused extBrowse.lua is gone.
+  * Mod Sources' questMetadata.lua change is part of Core; Mod Sources is a single file now.
+  * Mod names come from plugin file names plus a built-in list of nicer names (the game does not know MO2 folder names).
+  * Download: ~0.3 MB instead of ~15 MB (no generated data files any more).
+
+Fixed
+  * Treasures: the background "found" check never started when its list arrived after the first frame.
+  * NPCs / Places / Treasures: their lists and Topics entries could show stale data after the data changed.
+  * Landmass filter: quests of mods with more than one plugin were never matched to a landmass.
+  * World data: Project Cyrodiil's master (Cyr_Main.esm) was not recognised by name in two places.

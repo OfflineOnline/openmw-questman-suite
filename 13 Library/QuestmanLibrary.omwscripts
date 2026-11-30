@@ -1,0 +1,3 @@
+MENU: scripts/questman/librarySettings.lua
+PLAYER: scripts/questman/libraryPlayer.lua
+GLOBAL: scripts/questman/libraryGlobal.lua

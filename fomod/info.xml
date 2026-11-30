@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fomod>
+    <Name>Questman Suite</Name>
+    <Author>DocDoBig</Author>
+    <Version>1.1.0</Version>
+    <Description>Add-ons for Questman (OpenMW 0.50+): NPCs, Places, Treasures, Library, Notes, Location, Landmass filter, Postponed quests, Mod Sources, Progress Green. All data is read from your load order inside the game - no tools to run.</Description>
+    <Groups>
+        <element>User Interface</element>
+    </Groups>
+</fomod>

@@ -1,0 +1,6 @@
+sort_location: "Nach Ort"
+filter_axis_location: "Ort"
+group_no_location: "Kein bekannter Ort"
+location_label: "Ort (eigener)"
+location_label_auto: "Ort (geraten)"
+location_tip: "Stadt oder Region eintippen, um die Quest selbst zu markieren. Feld leeren, um wieder die automatische Schätzung zu verwenden."

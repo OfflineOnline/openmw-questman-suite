@@ -1,0 +1,15 @@
+# your personal overrides (made from the .example files) stay on your PC
+userGeo.lua
+userConfig.lua
+
+# release archives go to GitHub Releases, not into the repository
+/*.zip
+/*.7z
+
+# Windows / Mod Organizer leftovers
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+meta.ini
+*.bak
+*.tmp
